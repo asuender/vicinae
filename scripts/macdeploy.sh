@@ -29,7 +29,7 @@ MCP_BIN="$BUILD_DIR/bin/vicinae-mcp"
 INFERENCE_BIN="$BUILD_DIR/bin/vicinae-inference"
 INFO_PLIST="$BUILD_DIR/Info.plist"
 
-for f in "$SERVER_BIN" "$CLI_BIN" "$BROWSER_LINK_BIN" "$MCP_BIN" "$INFERENCE_BIN" "$INFO_PLIST"; do
+for f in "$SERVER_BIN" "$CLI_BIN" "$BROWSER_LINK_BIN" "$MCP_BIN" "$INFO_PLIST"; do
   if [[ ! -f "$f" ]]; then
     echo "macdeploy.sh: missing $f (build first)" >&2
     exit 1
